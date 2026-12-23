@@ -1,0 +1,7 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /studio
+Disallow: /report
+
+Sitemap: https://www.earthnowlive.com/sitemap.xml

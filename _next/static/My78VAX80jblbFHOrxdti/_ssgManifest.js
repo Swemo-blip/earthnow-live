@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fcamera\u002F[id]","\u002Fdrops\u002F[date]","\u002Flive\u002F[id]","\u002Fmoment\u002F[slug]","\u002Frooms\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
